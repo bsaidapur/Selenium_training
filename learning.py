@@ -7,5 +7,5 @@ class Numbers:
             else:
                 print("Odd number")
 
-    num = Numbers()
-    num.even_odd(start:10,end:20)
+num = Numbers()
+num.even_odd(10,20)
